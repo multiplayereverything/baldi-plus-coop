@@ -40,7 +40,7 @@ First Endless run: 7/8. The client still started its own reset timers, because t
 - don't stop to ask; skip anything that needs the desktop (the Alt+Tab test) and list it at the end.
 
 **Second PC:**
-- The repo lives in `Desktop/AIStuff/ai-work-pc-games/Baldi Multipplayer Mod`. `scripts/paths.ps1` finds the game folder.
+- The repo lives in `<your folder>/Baldi Multipplayer Mod`. `scripts/paths.ps1` finds the game folder.
 - The mod's lab paths were all `<game>/MultiplayerMod/...`. They now go through `Lab.Workspace` (`-bt-workspace`, default unchanged) and `Lab.Shared` (`-bt-shared`, the client's view of the host's command files): 75 paths in 26 files.
 - Restored `deps/` from the official BepInEx 5.4.23.5 and MelonLoader 0.7.3 releases. Installed BepInEx and the mod into the game. Rebuilt `private/melon-lab` as a plain copy.
 - Transport tests: 26/26, plus the no-keepalive mutant.

@@ -8,7 +8,7 @@ Updated 2026-10-27. Start here when picking the project up on a new PC. A new se
 - Target: Baldi's Basics Plus **0.14.5** (Steam, app 1275890), Windows x64, Unity 2020.3.49f1.
 - Two builds from one source tree: BepInEx 5.4.23.5 (x64) and MelonLoader 0.7.3. They play together; each game copy uses one loader.
 - Online play: Steam lobbies and P2P (the game's own Steamworks.NET) or LAN. No global relay; it was removed at the user's request.
-- Second PC (2026-10-27): the repo lives outside the game folder (`Desktop/AIStuff/ai-work-pc-games/Baldi Multipplayer Mod`); see the dev setup below.
+- Second PC (2026-10-27): the repo lives outside the game folder (`<your folder>/Baldi Multipplayer Mod`); see the dev setup below.
 
 ### Done in 0.9.3 (local)
 
@@ -59,7 +59,7 @@ Updated 2026-10-27. Start here when picking the project up on a new PC. A new se
 ## Dev setup on a new PC
 
 1. **Game:** install Baldi's Basics Plus from Steam (0.14.5). The usual path is `C:\Program Files (x86)\Steam\steamapps\common\Baldi's Basics Plus`.
-2. **Repo:** clone this repository anywhere. On the second PC it lives in `Desktop\AIStuff\ai-work-pc-games\Baldi Multipplayer Mod`, outside the game folder (the user's choice); inside the game folder as `MultiplayerMod` also works.
+2. **Repo:** clone this repository anywhere. On the second PC it lives in `<your folder>\Baldi Multipplayer Mod`, outside the game folder (the user's choice); inside the game folder as `MultiplayerMod` also works.
    - `scripts/paths.ps1` finds the game: `BT_GAME_ROOT`, else a folder above the repo holding `BALDI.exe`, else the default Steam path. The three Python tests that read game files use the same order.
    - Lab launches pass `-bt-workspace <repo>` to the BepInEx host and `-bt-shared <repo>` to the MelonLoader client, so lab results, logs, saves and command files land in the repo wherever it is. Without them the mod uses `<game>\MultiplayerMod` as before.
    - Commit as `multiplayereverything <347356261+multiplayereverything@users.noreply.github.com>` so no personal email reaches the public history.
